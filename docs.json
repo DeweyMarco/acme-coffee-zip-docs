@@ -23,38 +23,14 @@
     "groups": [
       {
         "group": "Getting Started",
-        "pages": ["index", "quickstart", "subscriptions", "shipping"]
+        "pages": [
+          "index",
+          "quickstart",
+          "subscriptions",
+          "shipping",
+          "returns"
+        ]
       }
     ]
   }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
