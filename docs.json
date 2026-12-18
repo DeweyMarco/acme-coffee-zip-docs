@@ -1,0 +1,24 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "version": 2,
+  "name": "Acme Coffee Docs",
+  "colors": {
+    "primary": "#7C4A2D",
+    "light": "#C98A5B",
+    "dark": "#5A3320"
+  },
+  "favicon": "/favicon.svg",
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Getting Started",
+        "pages": ["index", "quickstart", "subscriptions", "shipping"]
+      }
+    ]
+  }
+}
