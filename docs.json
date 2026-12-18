@@ -13,6 +13,12 @@
     "light": "/logo/light.svg",
     "dark": "/logo/dark.svg"
   },
+  "redirects": [
+    {
+      "source": "/help/shipping",
+      "destination": "/shipping"
+    }
+  ],
   "navigation": {
     "groups": [
       {
@@ -22,3 +28,33 @@
     ]
   }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
