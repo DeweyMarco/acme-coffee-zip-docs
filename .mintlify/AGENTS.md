@@ -8,5 +8,5 @@
 - Use Title Case for every heading.
 
 ## Components
-- Put helpful asides in a <Tip> component.
-- Put warnings in a <Warning> component.
+- Put helpful asides in a `<Tip>` component.
+- Put warnings in a `<Warning>` component.
