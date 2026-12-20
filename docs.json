@@ -27,13 +27,14 @@
           "index",
           "quickstart",
           "subscriptions",
-          "shipping",
           "returns"
         ]
       },
       {
         "group": "Orders and delivery",
-        "pages": []
+        "pages": [
+          "shipping"
+        ]
       }
     ]
   }
