@@ -30,6 +30,10 @@
           "shipping",
           "returns"
         ]
+      },
+      {
+        "group": "Orders and delivery",
+        "pages": []
       }
     ]
   }
