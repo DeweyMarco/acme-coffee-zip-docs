@@ -28,7 +28,8 @@
           "quickstart",
           "subscriptions",
           "shipping",
-          "returns"
+          "returns",
+          "legacy-plans"
         ]
       }
     ]
